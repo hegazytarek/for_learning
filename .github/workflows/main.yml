@@ -14,7 +14,7 @@ jobs:
         run: echo "test msg"
 
       - name: chechout repo
-        run: actions/checkout@v6.0.3
+        uses: actions/checkout@v6.0.3
 
       - name: List Repo files
         run: ls -la
