@@ -18,3 +18,16 @@ jobs:
 
       - name: List Repo files
         run: ls -la
+
+      - name: Print multi-line message
+        run: |
+          echo "test line1"
+          echo "TEST LINE2"
+          echo "and a third line!"
+          
+      - name: Print multi-line message 2
+        run: >
+          echo "test line1 - "
+          echo "TEST LINE2 - "
+          echo ""
+          echo "and a third line!"
